@@ -20,7 +20,7 @@ num1 = int(input("Enter first integer: "))
 num2 = int(input("Enter second integer: "))
 
 result(num1, num2)
-
+```
 ## Output
 <img width="342" height="92" alt="749461620-9bb7c58a-c626-463d-8efa-ff1ef1e472d9" src="https://github.com/user-attachments/assets/c0dfa27f-b953-4cfc-a3b4-aa537b481878" />
 
