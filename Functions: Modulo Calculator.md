@@ -14,7 +14,7 @@ To write a Python program that defines a function which accepts two values and r
 
 def result(a, b):
 
-print(a % b)
+print(a % b)```
 num1 = int(input("Enter first integer: "))
 
 num2 = int(input("Enter second integer: "))
